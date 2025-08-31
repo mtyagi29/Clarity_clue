@@ -1,0 +1,26 @@
+@startuml Audio_Transcription_Process
+
+actor Client
+participant "Flask App" as Flask
+participant "Whisper Model" as Whisper
+participant "SocketIO" as SocketIO
+
+== File Upload Process ==
+Client -> Flask: Upload audio file
+Flask -> Flask: Save file to uploads folder
+Flask -> Whisper: Transcribe audio file
+Whisper --> Flask: Transcription result
+Flask --> Client: Final transcription result
+
+== Live Microphone Transcription ==
+Client -> SocketIO: Start mic transcription
+SocketIO -> Flask: Send audio chunks
+Flask -> Whisper: Transcribe audio chunk
+Whisper --> Flask: Transcription result
+Flask --> SocketIO: Live transcription update
+SocketIO --> Client: Display live transcription
+
+Client -> SocketIO: Stop mic transcription
+SocketIO -> Flask: Clear audio buffer
+
+@enduml

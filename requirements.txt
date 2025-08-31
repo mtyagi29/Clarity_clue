@@ -1,0 +1,9 @@
+openai-whisper
+torch
+flask
+librosa
+soundfile
+numpy
+flask-socketio
+eventlet
+warnings

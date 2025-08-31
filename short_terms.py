@@ -1,0 +1,21 @@
+SHORT_TERMS = {
+    "ASAP": "As Soon As Possible",
+    "FYI": "For Your Information",
+    "ETA": "Estimated Time of Arrival",
+    "DIY": "Do It Yourself",
+    "KPI": "Key Performance Indicator",
+    "ROI": "Return on Investment",
+    "CEO": "Chief Executive Officer",
+    "CFO": "Chief Financial Officer",
+    "COO": "Chief Operating Officer",
+    "HR": "Human Resources",
+    "R&D": "Research and Development",
+    "B2B": "Business to Business",
+    "B2C": "Business to Consumer",
+    "CRM": "Customer Relationship Management",
+    "ERP": "Enterprise Resource Planning",
+    "EOD": "End Of Day",
+    "EOM": "End Of Message",
+    "PTO": "Paid Time Off",
+    "SOP": "Standard Operating Procedure"
+}
